@@ -1,0 +1,531 @@
+
+/* =========================================
+   RAMI CV - FOREST GREEN PREMIUM DESIGN
+========================================= */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', 'Cairo', sans-serif;
+    color: #26372E;
+    background: #F4F7F1;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   2. HERO SECTION
+========================================= */
+
+.hero {
+    max-width: 1450px;
+    min-height: 650px;
+    margin: 30px auto;
+    padding: 45px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+
+    direction: ltr;
+    background: #F4F7F1;
+}
+
+
+/* Profile Image */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    height: 560px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 260px 260px 12px 12px;
+    border: 12px solid #E8EFE5;
+
+    box-shadow: 0 15px 40px rgba(23, 61, 53, 0.12);
+}
+
+
+/* Introduction Content */
+
+.hero-content {
+    flex: 1;
+    direction: rtl;
+    text-align: right;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #63866D;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    color: #173D35;
+    text-align: right;
+    font-size: 65px;
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.hero-content h2 {
+    color: #315C4C;
+    font-size: 25px;
+    line-height: 1.6;
+    font-weight: 600;
+    margin: 15px 0 25px;
+    padding: 0;
+    border: none;
+}
+
+.hero-description {
+    color: #52645A;
+    font-size: 17px;
+    line-height: 2.1;
+}
+
+
+/* Skills Tags */
+
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.hero-tags span {
+    display: inline-block;
+    color: #315C4C;
+    background: #E8EFE5;
+    border: 1px solid #C9D9C5;
+    border-radius: 30px;
+    padding: 10px 17px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* My Vision Card */
+
+.hero-dream {
+    color: #40564A;
+    background: #E8EFE5;
+
+    border-right: 3px solid #63866D;
+    padding: 20px;
+    margin-top: 30px;
+
+    border-radius: 5px;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.hero-dream strong {
+    display: block;
+    color: #315C4C;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   3. PERSONAL INFORMATION SECTION
+========================================= */
+
+.personal-section {
+    width: 100%;
+    max-width: 1450px;
+
+    margin: 0 auto;
+    padding: 60px 7%;
+
+    background: #F4F7F1;
+    color: #26372E;
+}
+
+
+/* Section Heading */
+
+.personal-section h2 {
+    color: #173D35;
+    font-size: 30px;
+    font-weight: 700;
+
+    text-align: right;
+
+    margin: 0 0 35px;
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #D5E1D2;
+}
+
+
+/* =========================================
+   4. FORM CARD
+========================================= */
+
+.personal-section form {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: auto;
+    padding: 40px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px 30px;
+
+    background: #FFFFFF;
+    border: 1px solid #DCE6D9;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(23, 61, 53, 0.07);
+}
+
+
+/* =========================================
+   5. INPUT GROUPS
+========================================= */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+    min-width: 0;
+}
+
+
+/* Labels */
+
+.form-group label {
+    display: block;
+
+    color: #315C4C;
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0;
+}
+
+
+/* Input Fields */
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+    height: 52px;
+
+    padding: 12px 16px;
+
+    color: #26372E;
+    background: #F8FAF7;
+
+    border: 1px solid #D5E1D2;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #91A397;
+}
+
+
+/* Input Focus */
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #63866D;
+    background: #FFFFFF;
+
+    box-shadow: 0 0 0 3px rgba(99, 134, 109, 0.15);
+}
+
+
+/* Date Input */
+
+.form-group input[type="date"] {
+    color-scheme: light;
+}
+
+
+/* =========================================
+   6. FORM BUTTONS
+========================================= */
+
+.form-buttons {
+    grid-column: 1 / -1;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 10px;
+}
+
+
+/* General Button */
+
+.form-buttons button {
+    padding: 14px 30px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+/* Submit Button */
+
+.form-buttons button[type="submit"] {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #173D35, #63866D);
+
+    box-shadow: 0 8px 20px rgba(23, 61, 53, 0.18);
+}
+
+.form-buttons button[type="submit"]:hover {
+    background: #315C4C;
+    transform: translateY(-2px);
+}
+
+
+/* Reset Button */
+
+.form-buttons button[type="reset"] {
+    color: #315C4C;
+    background: #E8EFE5;
+    border: 1px solid #C9D9C5;
+}
+
+.form-buttons button[type="reset"]:hover {
+    background: #DCE8D8;
+}
+
+
+/* =========================================
+   7. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 850px) {
+
+    .hero {
+        flex-direction: column;
+        padding: 35px 25px;
+        gap: 35px;
+    }
+
+    .hero-image img {
+        max-width: 380px;
+        height: 430px;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h1,
+    .hero-content h2 {
+        text-align: center;
+    }
+
+    .hero-tags {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================
+   8. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 650px) {
+
+    .hero {
+        padding: 25px 18px;
+        margin: 15px auto;
+    }
+
+    .hero-image img {
+        max-width: 290px;
+        height: 340px;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-dream {
+        font-size: 14px;
+    }
+
+
+    /* Personal Information */
+
+    .personal-section {
+        padding: 35px 18px;
+    }
+
+    .personal-section h2 {
+        font-size: 23px;
+    }
+
+
+    /* One Column on Mobile */
+
+    .personal-section form {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 22px;
+    }
+
+
+    /* Full Width Buttons */
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+
+}
+
+/* =========================================
+   9. PREMIUM NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #173D35;
+
+    box-shadow: 0 5px 25px rgba(23, 61, 53, 0.15);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* RAMI LOGO */
+
+.navbar-logo {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.navbar-logo span {
+    color: #A8C5A0;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar-links a {
+    color: #E8EFE5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.navbar-links a:hover {
+    color: #A8C5A0;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        min-height: 75px;
+        padding: 0 20px;
+    }
+
+    .navbar-logo {
+        font-size: 27px;
+    }
+
+    .navbar-links {
+        gap: 13px;
+    }
+
+    .navbar-links a {
+        font-size: 11px;
+    }
+
+}
